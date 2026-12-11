@@ -6,7 +6,7 @@
 
 A one-line excuse for the moment "it works on my machine" meets production — built for the make.fun bounty [It Works on My Machine: One Line Excuse](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016).
 
-`main.py` (Python 3, no dependencies) writes the excuse to `/output/entry.txt` (UTF-8, 134 characters, a single line).
+`main.py` (Python 3, no dependencies) writes the excuse to `/output/entry.txt` (UTF-8, 136 characters, a single line).
 
 > My laptop was still running yesterday's warm cache, the token died at 03:00 in your timezone, and the CFO watched me click Deploy twice.
 
